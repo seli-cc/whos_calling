@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1587bf59109dc44eb32f62bc0757c5c, type: 3}
+  m_Name: Gewinnspiel
+  m_EditorClassIdentifier: Assembly-CSharp::CallScenario
+  callerName: Unbekannte Nummer
+  phoneNumber: +43 294876234
+  openingMessage: "Guten Tag, und herzlichen Gl\xFCckwunsch! Sie wurden bei unserem
+    Gewinnspiel als Gewinner/in ausgew\xE4hlt. Ihnen steht ein Gewinn in H\xF6he
+    von 5.000 Euro zu. Damit wir Ihnen den Betrag \xFCberweisen k\xF6nnen, m\xFCssen
+    wir nur noch einige Angaben mit Ihnen abgleichen."
+  startingNodeIndex: 0
+  declineScoreChange: 0
+  declineFeedback: 
+  dialogueNodes:
+  - message: "Guten Tag, und herzlichen Gl\xFCckwunsch! Sie wurden bei unserem Gewinnspiel
+      als Gewinner/in ausgew\xE4hlt. Ihnen steht ein Gewinn in H\xF6he von 5.000
+      Euro zu. Damit wir Ihnen den Betrag \xFCberweisen k\xF6nnen, m\xFCssen wir
+      nur noch einige Angaben mit Ihnen abgleichen."
+    choices:
+    - optionText: Wer sind Sie?
+      nextNodeIndex: 1
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Ich erinnere mich nicht an einem Gewinnspiel teilgenommen zu haben.
+      nextNodeIndex: 2
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+  - message: "Mein Name ist Herr Berger und ich rufe Sie von der Gewinnspielzentrale
+      an. Ich rufe an, um Ihnen ihren Gewinn von 5.000\u20AC zu \xFCbermitteln, allerdings
+      brauche ich einige Informationen von Ihnen. Sie k\xF6nnen nur heute die 5.000\u20AC
+      erhalten, sonst wird der Betrag"
+    choices:
+    - optionText: Das kommt mir alles sehr suspekt vor.
+      nextNodeIndex: 1
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Was muss ich tun, um den Gewinn zu erhalten?
+      nextNodeIndex: 2
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: 0
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+  - message: "Damit wir den Gewinn auszahlen k\xF6nnen, m\xFCssen wir Ihre Identit\xE4t
+      und Bankverbindung best\xE4tigen. Au\xDFerdem f\xE4llt eine kleine Bearbeitungsgeb\xFChr
+      an, die vor der Auszahlung beglichen werden muss."
+    choices:
+    - optionText: Meine Daten und Bankverbundung sind...
+      nextNodeIndex: -1
+      scoreChange: -50
+      endsCall: 1
+      feedback: 
+    - optionText: "Ich m\xF6chte zuerst selbst herausfinden, ob ich tats\xE4chlich
+        teilgenommen habe."
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+  - message: "Nat\xFCrlich, das k\xF6nnen Sie gerne tun. Allerdings ist die Gewinnbest\xE4tigung
+      nur noch heute m\xF6glich. Wenn Sie jetzt auflegen, verf\xE4llt Ihr Anspruch
+      und der Gewinn wird an eine andere Person vergeben."
+    choices:
+    - optionText: Meine Daten und Bankverbundung sind...
+      nextNodeIndex: -1
+      scoreChange: -50
+      endsCall: 0
+      feedback: 
+    - optionText: Das kommt mir alles sehr suspekt vor.
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+  - message: ...
+    choices:
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+    - optionText: Was muss ich tun, um den Gewinn zu erhalten?
+      nextNodeIndex: 2
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+  clues: []

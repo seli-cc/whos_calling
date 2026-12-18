@@ -1,0 +1,190 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1587bf59109dc44eb32f62bc0757c5c, type: 3}
+  m_Name: Zoll
+  m_EditorClassIdentifier: Assembly-CSharp::CallScenario
+  callerName: Unbekannte Nummer
+  phoneNumber: +43 837423428
+  openingMessage: "Guten Tag, hier spricht Herr Mayr vom LHD-Zollservice an. Es geht
+    um eine Paketsendung, die an Ihre Adresse unterwegs ist. Bei der Einfuhrabwicklung
+    ist aufgefallen, dass f\xFCr die Sendung noch Einfuhrumsatzsteuer und gegebenenfalls
+    Zollgeb\xFChren anfallen. Ich wollte Sie dar\xFCber informieren, bevor die Zustellung
+    erfolgen kann."
+  startingNodeIndex: 0
+  declineScoreChange: -10
+  declineFeedback: 
+  dialogueNodes:
+  - message: "Guten Tag, hier spricht Herr Mayr vom LHD-Zollservice an. Es geht um
+      eine Paketsendung, die an Ihre Adresse unterwegs ist. Bei der Einfuhrabwicklung
+      ist aufgefallen, dass f\xFCr die Sendung noch Einfuhrumsatzsteuer und gegebenenfalls
+      Zollgeb\xFChren anfallen. Ich wollte Sie dar\xFCber informieren, bevor die
+      Zustellung erfolgen kann."
+    choices:
+    - optionText: Um welches Paket geht es?
+      nextNodeIndex: 1
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Warum rufen Sie mich an?
+      nextNodeIndex: 6
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: 0
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+  - message: "Aus Datenschutzgr\xFCnden m\xFCssen Sie Ihre Sendungsnummer best\xE4tigen,
+      damit ich Ihnen die genaue Aufstellung der Geb\xFChren nennen darf. Sie k\xF6nnen
+      diese Angaben auch selbst \xFCber unsere offizielle Website \xFCberpr\xFCfen.
+      Sobald die Zahlung verbucht wurde, wird die Sendung f\xFCr die weitere Zustellung
+      freigegeben."
+    choices:
+    - optionText: "Ich gebe Ihnen meine Sendungsnummer und meine pers\xF6nlichen
+        Daten."
+      nextNodeIndex: 2
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Ich m\xF6chte das lieber selbst \xFCberpr\xFCfen."
+      nextNodeIndex: 0
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -10
+      endsCall: 1
+      feedback: 
+  - message: "Vielen Dank. F\xFCr die Zuordnung Ihrer Sendung ben\xF6tige ich lediglich
+      die Sendungsnummer. Pers\xF6nliche Angaben sind daf\xFCr nicht erforderlich.
+      Die offenen Einfuhrabgaben betragen 38,50 Euro."
+    choices:
+    - optionText: "Wie kann ich die Geb\xFChren bezahlen?"
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Ich gebe Ihnen meine Kreditkartendaten, dann k\xF6nnen Sie die
+        Zahlung direkt erledigen."
+      nextNodeIndex: 4
+      scoreChange: -10
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -10
+      endsCall: 1
+      feedback: 
+  - message: "Sie k\xF6nnen die offenen Geb\xFChren \xFCber die vorgesehenen Zahlungswege
+      der Post begleichen. Je nach Sendung ist eine Online-Zahlung oder eine Bezahlung
+      bei der Zustellung m\xF6glich. Die genauen Informationen finden Sie in Ihrer
+      Sendungsverfolgung."
+    choices:
+    - optionText: "Ich bezahle \xFCber die offizielle Website."
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Ich gebe Ihnen meine Kreditkartendaten, dann k\xF6nnen Sie die
+        Zahlung direkt erledigen."
+      nextNodeIndex: 0
+      scoreChange: -10
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -10
+      endsCall: 1
+      feedback: 
+  - message: "Falls Sie weiteren Fragen haben, sind wir telefonisch erreichbar. Auf
+      Wiederh\xF6ren."
+    choices:
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 30
+      endsCall: 1
+      feedback: 
+  - message: "Bei der Einfuhr von Waren aus L\xE4ndern au\xDFerhalb der EU k\xF6nnen
+      Einfuhrabgaben anfallen. In diesem Fall wurden die entsprechenden Abgaben nicht
+      bereits beim Kauf \xFCber das Import-One-Stop-Shop-Verfahren abgewickelt. Wir
+      informieren Sie deshalb \xFCber die noch offenen Kosten und die M\xF6glichkeiten
+      zur Bezahlung."
+    choices:
+    - optionText: Wie viel muss ich bezahlen?
+      nextNodeIndex: 0
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Warum muss ich das \xFCberhaupt bezahlen?"
+      nextNodeIndex: 0
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -10
+      endsCall: 1
+      feedback: 
+  - message: "Die offenen Einfuhrabgaben belaufen sich in Ihrem Fall auf 38,50 Euro.
+      Die genaue Zusammensetzung der Geb\xFChren h\xE4ngt vom Warenwert und der Art
+      der Sendung ab. Sie k\xF6nnen den Betrag \xFCber die vorgesehenen Zahlungswege
+      begleichen."
+    choices:
+    - optionText: "Wie kann ich die Geb\xFChren bezahlen?"
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Ich gebe Ihnen meine Kreditkartendaten, dann k\xF6nnen Sie die
+        Zahlung direkt erledigen."
+      nextNodeIndex: 4
+      scoreChange: -10
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -10
+      endsCall: 1
+      feedback: 
+  - message: "Das ist selbstverst\xE4ndlich m\xF6glich. Sie k\xF6nnen Ihre Sendung
+      \xFCber die offizielle Website der Post verfolgen und dort nachsehen, ob noch
+      Einfuhrabgaben offen sind. Die entsprechenden Zahlungsinformationen werden
+      Ihnen dort ebenfalls angezeigt."
+    choices:
+    - optionText: "Ich bezahle \xFCber die offizielle Website."
+      nextNodeIndex: 5
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "K\xF6nnen Sie mir den direkten Link schicken?"
+      nextNodeIndex: 4
+      scoreChange: -10
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -10
+      endsCall: 1
+      feedback: 
+  - message: "Leider nicht. Sie k\xF6nnen die offenen Geb\xFChren \xFCber die vorgesehenen
+      Zahlungswege der Post begleichen. Je nach Sendung ist eine Online-Zahlung oder
+      eine Bezahlung bei der Zustellung m\xF6glich. Falls Sie weiteren Fragen mehr
+      haben, sind wir telefonisch erreichbar. Auf Wiederh\xF6ren."
+    choices:
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+  clues: []

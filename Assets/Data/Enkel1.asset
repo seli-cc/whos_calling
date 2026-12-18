@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1587bf59109dc44eb32f62bc0757c5c, type: 3}
+  m_Name: Enkel1
+  m_EditorClassIdentifier: Assembly-CSharp::CallScenario
+  callerName: Unbekannte Nummer
+  phoneNumber: 56457457567
+  openingMessage: "\u201EHallo Oma, ich bin's! Ich brauche dringend deine Hilfe:
+    Ich hatte gerade einen schweren Autounfall und die Polizei hat mich festgenommen.
+    Sie haben gesagt, sie k\xF6nnen mich auf Kaution wieder freilassen. Kannst du
+    mir Geld \xFCberweisen? Bitte, ich brauche es dringend\u201C"
+  startingNodeIndex: 0
+  declineScoreChange: 0
+  declineFeedback: 
+  dialogueNodes:
+  - message: "\u201EHallo Oma, ich bin's! Ich brauche dringend deine Hilfe: Ich hatte
+      gerade einen schweren Autounfall und die Polizei hat mich festgenommen. Sie
+      haben gesagt, sie k\xF6nnen mich auf Kaution wieder freilassen. Kannst du mir
+      Geld \xFCberweisen? Bitte, ich brauche es dringend\u201C"
+    choices:
+    - optionText: Wer bist du?
+      nextNodeIndex: 1
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Wie viel brauchst du?
+      nextNodeIndex: 0
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+  - message: "Oma, wir haben keine Zeit f\xFCr dumme Spielchen! Sie sperren mich
+      gleich weg, du musst mir JETZT dringend helfen! Ich brauche das Geld JETZT!!"
+    choices:
+    - optionText: Das kommt mir alles sehr suspekt vor.
+      nextNodeIndex: 2
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Na gut, ich \xFCberweise es dir."
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+  - message: "Oma, wir haben keine Zeit f\xFCr dumme Spielchen! SCHICK MIR JETZT
+      DAS GELD!!"
+    choices:
+    - optionText: "Na gut, ich \xFCberweise es dir."
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+  - message: "\"\xDCberweise das Geld auf meine neue Kartennummer: 5432...\""
+    choices:
+    - optionText: "Okay, ist \xFCberwiesen"
+      nextNodeIndex: -1
+      scoreChange: -50
+      endsCall: 1
+      feedback: 
+    - optionText: "Warte, die Bankverbindung ist nicht von \xD6sterreich,... wo bist
+        du?"
+      nextNodeIndex: 5
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+  - message: Oma, wir haben keine Zeit!!! Ohne das Geld sperren sie mich ein, TU
+      ES SOFORT!
+    choices:
+    - optionText: "Okay, ist \xFCberwiesen"
+      nextNodeIndex: -1
+      scoreChange: -50
+      endsCall: 1
+      feedback: 
+    - optionText: Das kommt mir alles sehr suspekt vor
+      nextNodeIndex: 1
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+  - message: "Ich brauch 5.000\u20AC. Schnell, sonst nehmen sie mir das Handy weg!!"
+    choices:
+    - optionText: "Na gut, ich \xFCberweise es dir."
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Sag mir wo du bist, ich komme zu dir
+      nextNodeIndex: 7
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+  - message: NEIN! Sie sperren mich gleich weg, du musst mir JETZT dringend helfen!
+      Ich brauche das Geld JETZT!!
+    choices:
+    - optionText: "Na gut, ich \xFCberweise es dir."
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Lass mich mit den Polizisten sprechen.
+      nextNodeIndex: 1
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+  - message: NEIN! Sie sperren mich gleich weg, du musst mir JETZT dringend helfen!
+      Ich brauche das Geld JETZT!!
+    choices:
+    - optionText: "Na gut, ich \xFCberweise es dir."
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Das kommt mir alles sehr suspekt vor
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+  clues: []

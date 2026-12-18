@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1587bf59109dc44eb32f62bc0757c5c, type: 3}
+  m_Name: Enkel2
+  m_EditorClassIdentifier: Assembly-CSharp::CallScenario
+  callerName: Enkelkind C.
+  phoneNumber: +43 4739487344
+  openingMessage: "Hallo Oma, ich bin's! Ich brauche deine Hilfe: Ich habe vergessen,
+    bei der Polizei eine Strafe abzubezahlen. Es ist schon heute f\xE4llig, kannst
+    du mir Geld \xFCberweisen? Bitte, ich brauche es dringend"
+  startingNodeIndex: 0
+  declineScoreChange: 0
+  declineFeedback: 
+  dialogueNodes:
+  - message: "Hallo Oma, ich bin's! Ich brauche deine Hilfe: Ich habe vergessen,
+      bei der Polizei eine Strafe abzubezahlen. Es ist schon heute f\xE4llig, kannst
+      du mir Geld \xFCberweisen? Bitte, ich brauche es dringend"
+    choices:
+    - optionText: Wer bist du?
+      nextNodeIndex: 1
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Wie viel brauchst du?
+      nextNodeIndex: 0
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -20
+      endsCall: 1
+      feedback: 
+  - message: Ich bin's, Carla... Oma, ist alles okay bei dir? Hast du deine Tabletten
+      schon genommen?
+    choices:
+    - optionText: Das kommt mir alles sehr suspekt vor
+      nextNodeIndex: 2
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Na gut, ich \xFCberweise es dir."
+      nextNodeIndex: 0
+      scoreChange: 10
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -10
+      endsCall: 0
+      feedback: 
+  - message: Ehhh... okay? Ich glaube, es geht dir heute nicht gut. Ich rufe Mama
+      und Papa an.
+    choices:
+    - optionText: "Na gut, ich \xFCberweise es dir."
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -20
+      endsCall: 1
+      feedback: 
+  - message: "\xDCberweise das Geld auf meine neue Kartennummer: 5432..."
+    choices:
+    - optionText: "Okay, ist \xFCberwiesen"
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+    - optionText: Warte, was ist mit deiner alten Banknummer passiert?
+      nextNodeIndex: 5
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -20
+      endsCall: 1
+      feedback: 
+  - message: "Meine Karte ist im Urlaub in Frankreich gestohlen worden, das hab ich
+      dir ja schon erz\xE4hlt."
+    choices:
+    - optionText: "Okay, ist \xFCberwiesen"
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+    - optionText: Das kommt mir alles sehr suspekt vor
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: -20
+      endsCall: 1
+      feedback: 
+  clues: []

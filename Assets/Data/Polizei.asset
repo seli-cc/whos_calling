@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1587bf59109dc44eb32f62bc0757c5c, type: 3}
+  m_Name: Polizei
+  m_EditorClassIdentifier: Assembly-CSharp::CallScenario
+  callerName: Unbekannte Nummer
+  phoneNumber: +43 34635747568
+  openingMessage: "Guten Tag, hier spricht Inspektor Leitner von der Polizei. Wir
+    f\xFChren derzeit Ermittlungen zu einer Einbruchsserie in Ihrer Wohngegend durch.
+    Bei einem der Verd\xE4chtigen wurde eine Liste mit Namen und Adressen gefunden,
+    auf der auch Ihre Daten stehen. Ich rufe Sie an, um Sie dar\xFCber zu informieren
+    und einige Fragen zu stellen."
+  startingNodeIndex: 0
+  declineScoreChange: -10
+  declineFeedback: 
+  dialogueNodes:
+  - message: "Guten Tag, hier spricht Inspektor Leitner von der Polizei. Wir f\xFChren
+      derzeit Ermittlungen zu einer Einbruchsserie in Ihrer Wohngegend durch. Bei
+      einem der Verd\xE4chtigen wurde eine Liste mit Namen und Adressen gefunden,
+      auf der auch Ihre Daten stehen. Ich rufe Sie an, um Sie dar\xFCber zu informieren
+      und einige Fragen zu stellen."
+    choices:
+    - optionText: Was genau ist passiert?
+      nextNodeIndex: 1
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Woher haben Sie meine Telefonnummer?
+      nextNodeIndex: 7
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -10
+      scoreChange: -10
+      endsCall: 1
+      feedback: 
+  - message: "Bei einer Festnahme in Ihrer N\xE4he wurden Unterlagen sichergestellt,
+      die auf m\xF6gliche weitere Einbruchsziele hinweisen. Ihr Name und Ihre Adresse
+      befinden sich ebenfalls auf dieser Liste. Wir m\xF6chten deshalb \xFCberpr\xFCfen,
+      ob Ihre pers\xF6nlichen Wertgegenst\xE4nde und Ihr Eigentum ausreichend gesch\xFCtzt
+      sind."
+    choices:
+    - optionText: Was soll ich jetzt tun?
+      nextNodeIndex: 2
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Das kommt mir alles sehr suspekt vor
+      nextNodeIndex: 0
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+  - message: "Zun\xE4chst w\xFCrde ich gerne wissen, ob Sie Bargeld oder Wertgegenst\xE4nde
+      zu Hause aufbewahren. Au\xDFerdem w\xE4re es hilfreich zu wissen, wann Sie
+      \xFCblicherweise nicht zu Hause sind."
+    choices:
+    - optionText: "Ich beantworte Ihre Fragen zu meinen Wertgegenst\xE4nden und meinen
+        Gewohnheiten."
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Ich m\xF6chte keine privaten Informationen am Telefon weitergeben."
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+  - message: "Diese Information ist \xFCberraus wichtig f\xFCr unsere Ermittlung.
+      Wenn Sie uns jetzt nicht helfen, dann k\xF6nnte schon heute Nacht bei Ihnen
+      eingebrochen werden."
+    choices:
+    - optionText: Das kommt mir alles sehr suspekt vor.
+      nextNodeIndex: 5
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Ich beantworte Ihre Fragen zu meinen Wertgegenst\xE4nden und meinen
+        Gewohnheiten."
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -10
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+  - message: "Vielen Dank f\xFCr Ihre Kooperation."
+    choices:
+    - optionText: Auflegen
+      nextNodeIndex: 0
+      scoreChange: -50
+      endsCall: 1
+      feedback: 
+  - message: "Keine Sorge, ich bin ein echter Polizist und das hier ist ein echter
+      Fall. Wir brauchen nur einige Informationen von Ihnen, um sie und Ihre Wertgegenst\xE4nde
+      zu besch\xFCtzen."
+    choices:
+    - optionText: "Ich beantworte Ihre Fragen zu meinen Wertgegenst\xE4nden und meinen
+        Gewohnheiten."
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+  - message: Ihre Kontaktdaten wurden im Zuge unserer Ermittlungen ermittelt. Wir
+      versuchen derzeit, alle Personen zu erreichen, deren Daten auf der sichergestellten
+      Liste stehen.
+    choices:
+    - optionText: Was soll ich jetzt tun?
+      nextNodeIndex: 3
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Was brauchen Sie von mir?
+      nextNodeIndex: 8
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+  - message: "Wir brauchen zur Best\xE4tigung Ihren Namen, Adresse, und ob Sie alleine
+      Wohnen."
+    choices:
+    - optionText: "Ich beantworte Ihre Fragen zu meinen Wertgegenst\xE4nden und meinen
+        Gewohnheiten."
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: "Ich m\xF6chte keine privaten Informationen am Telefon weitergeben."
+      nextNodeIndex: 8
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+  - message: "Diese Information ist \xFCberraus wichtig f\xFCr unsere Ermittlung.
+      Wenn Sie uns jetzt nicht helfen, dann k\xF6nnte schon heute Nacht bei Ihnen
+      eingebrochen werden."
+    choices:
+    - optionText: "Ich beantworte Ihre Fragen zu meinen Wertgegenst\xE4nden und meinen
+        Gewohnheiten."
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 0
+      feedback: 
+    - optionText: Das kommt mir alles sehr suspekt vor.
+      nextNodeIndex: 4
+      scoreChange: 0
+      endsCall: 1
+      feedback: 
+    - optionText: Auflegen
+      nextNodeIndex: -1
+      scoreChange: 10
+      endsCall: 1
+      feedback: 
+  clues: []
